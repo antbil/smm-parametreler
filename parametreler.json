@@ -1,0 +1,37 @@
+{
+ "surum": "2026.11.27",
+ "aciklama": "ANT SMM yıllık vergi / SGK parametreleri. Tarife dilimleri: [üst sınır, oran], son dilimin üst sınırı null (sınırsız).",
+ "sgk": {
+  "2026": {
+   "asgari_brut": 33030.0, "tavan": 297270.0, "sgk_isci": 0.14, "issizlik_isci": 0.01,
+   "sgk_isveren": 0.2175, "issizlik_isveren": 0.02, "damga": 0.00759,
+   "tarife": [[190000, 0.15], [400000, 0.20], [1500000, 0.27], [5300000, 0.35], [null, 0.40]],
+   "tesvik_puanlari": [[2, "imalat dışı"], [5, "imalat"]],
+   "kaynak": "Asgari Ücret Tespit Komisyonu (RG 26.12.2025); GV Genel Tebliği Seri No 332 (RG 31.12.2025); 7566 s. K. (RG 19.12.2025): işveren MYÖ %12 + GSS %7,5 + kısa vade %2,25; hazine teşviki imalat dışı 2, imalat 5 puan"
+  }
+ },
+ "gv_tarife_ucret_disi": {
+  "2026": [[190000, 0.15], [400000, 0.20], [1000000, 0.27], [5300000, 0.35], [null, 0.40]]
+ },
+ "oranlar": {
+  "kurumlar_vergisi": 0.25, "asgari_kurumlar_vergisi": 0.10, "gecici_vergi_sahis": 0.15,
+  "finansman_gider_kisitlamasi": 0.10, "ba_bs_esik": 5000.0
+ },
+ "tatiller": [
+  "2026-01-01", "2026-03-20", "2026-03-21", "2026-03-22", "2026-04-23", "2026-05-01", "2026-05-19", "2026-05-27",
+  "2026-05-28", "2026-05-29", "2026-05-30", "2026-07-15", "2026-08-30", "2026-10-29",
+  "2027-01-01", "2027-03-09", "2027-03-10", "2027-03-11", "2027-04-23", "2027-05-01", "2027-05-16", "2027-05-17",
+  "2027-05-18", "2027-05-19", "2027-07-15", "2027-08-30", "2027-10-29"
+ ],
+ "defter_hadleri": {
+  "yil": 2026,
+  "not": "2027 geçişinde 2026 iş hacmi, Aralık 2026'da yayımlanacak 2027 hadleriyle karşılaştırılır (ASMMMO). Tebliğ çıkana kadar 2026 hadleri GEÇİCİ olarak kullanılıyor.",
+  "vuk177": {"alis": 2500000, "satis": 3500000, "hasilat": 1200000, "karma": 2500000,
+             "kaynak": "VUK Genel Tebliği Sıra No 588, RG 31.12.2025 / 33124 (5. mük.)"},
+  "gvk48": {"alis": 1200000, "satis": 1900000, "hasilat": 600000, "karma": 1200000,
+            "kira_buyuksehir": 99000, "kira_diger": 60000,
+            "kaynak": "Gelir Vergisi Genel Tebliği Seri No 332, RG 31.12.2025"},
+  "efatura": {"brut_satis": 3000000, "sektorel": 500000,
+              "kaynak": "VUK Genel Tebliği Sıra No 509 (IV.1.4); 589. Tebliğ ile değişmedi"}
+ }
+}
